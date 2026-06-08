@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "playwright-test": {
+      "type": "stdio",
+      "command": "bash",
+      "args": [".cursor/playwright-test-wrapper.sh"]
+    }
+  }
+}

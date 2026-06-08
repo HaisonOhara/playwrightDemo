@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minhas Tarefas</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Minhas Tarefas</h1>
+        <p class="subtitle">Demo para Playwright Skills e Test Agents</p>
+      </header>
+
+      <section class="new-todo" aria-label="Nova tarefa">
+        <input
+          id="new-todo-input"
+          type="text"
+          placeholder="O que precisa ser feito?"
+          aria-label="O que precisa ser feito?"
+          autocomplete="off"
+        />
+      </section>
+
+      <section class="todo-section" aria-label="Lista de tarefas">
+        <ul id="todo-list" class="todo-list" aria-label="Tarefas"></ul>
+        <p id="empty-state" class="empty-state">Nenhuma tarefa ainda. Adicione uma acima.</p>
+      </section>
+
+      <footer class="footer" id="footer" hidden>
+        <span id="active-count" aria-live="polite">0 itens ativos</span>
+        <nav class="filters" aria-label="Filtros">
+          <button type="button" class="filter active" data-filter="all">Todas</button>
+          <button type="button" class="filter" data-filter="active">Ativas</button>
+          <button type="button" class="filter" data-filter="completed">Concluídas</button>
+        </nav>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
